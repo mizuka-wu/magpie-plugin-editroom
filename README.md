@@ -12,15 +12,17 @@ given by hand goes away: the editor joins the same Library that already carries
 Chrome DevTools and Context7, and magpie hands it out from there.
 
 ```bash
-magpie plugin add ~/Projects/magpie-plugin-editroom
+magpie plugin add @mizuka-wu/magpie-plugin-editroom
 ```
 
-(or on the Plugins page, **Install from…** → that folder). The npm name in
-`package.json`, `@mizuka-wu/magpie-plugin-editroom`, is free on the registry and
-`magpie plugin add editroom` will find it once published; `npm publish` needs an
-`npm login` first, which this machine is not signed in to. Without either, paste
-the Library entry yourself — the plugin prints it when it finds no `magpie`
-command to ask.
+(or on the Plugins page, search `editroom` and install it there; a package from
+your own repository is not in the Discover sections, but the search finds it by
+name, summary or publisher). Working from a checkout instead of npm, point at the
+folder and nothing is installed:
+
+```bash
+magpie plugin add ~/Projects/magpie-plugin-editroom
+```
 
 ## What it does
 

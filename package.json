@@ -28,7 +28,11 @@
     "editroom",
     "video",
     "video-editor",
-    "timeline"
+    "video-editing",
+    "timeline",
+    "captions",
+    "color-grading",
+    "macos"
   ],
   "license": "MIT",
   "publishConfig": {
