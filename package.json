@@ -1,6 +1,6 @@
 {
   "name": "@mizuka-wu/magpie-plugin-editroom",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Editroom for magpie — the video editor's own MCP tools join magpie's Library, so every agent you connect can cut video without any agent-side MCP setup",
   "type": "module",
   "main": "./index.mjs",
@@ -48,7 +48,7 @@
   "homepage": "https://github.com/mizuka-wu/magpie-plugin-editroom#readme",
   "magpie": {
     "name": "Editroom",
-    "icon": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNTYgMjU2IiByb2xlPSJpbWciIGFyaWEtbGFiZWw9IkVkaXRyb29tIj48ZGVmcz48bGluZWFyR3JhZGllbnQgaWQ9ImciIHgxPSIwIiB5MT0iMCIgeDI9IjEiIHkyPSIxIj48c3RvcCBvZmZzZXQ9IjAiIHN0b3AtY29sb3I9IiNmZmI4NmIiLz48c3RvcCBvZmZzZXQ9IjEiIHN0b3AtY29sb3I9IiNmMDUyM2YiLz48L2xpbmVhckdyYWRpZW50PjwvZGVmcz48cmVjdCB3aWR0aD0iMjU2IiBoZWlnaHQ9IjI1NiIgcng9IjU4IiBmaWxsPSJ1cmwoI2cpIi8+PGcgZmlsbD0iI2ZmZiIgb3BhY2l0eT0iLjkyIj48cmVjdCB4PSIzNiIgeT0iNTgiIHdpZHRoPSIxODQiIGhlaWdodD0iMTQwIiByeD0iMTgiLz48cmVjdCB4PSI1MiIgeT0iNzQiIHdpZHRoPSIyMiIgaGVpZ2h0PSIyMiIgcng9IjUiIGZpbGw9IiMyYjFhMTIiLz48cmVjdCB4PSI1MiIgeT0iMTYwIiB3aWR0aD0iMjIiIGhlaWdodD0iMjIiIHJ4PSI1IiBmaWxsPSIjMmIxYTEyIi8+PHJlY3QgeD0iMTgyIiB5PSI3NCIgd2lkdGg9IjIyIiBoZWlnaHQ9IjIyIiByeD0iNSIgZmlsbD0iIzJiMWExMiIvPjxyZWN0IHg9IjE4MiIgeT0iMTYwIiB3aWR0aD0iMjIiIGhlaWdodD0iMjIiIHJ4PSI1IiBmaWxsPSIjMmIxYTEyIi8+PC9nPjxwYXRoIGQ9Ik0xMTYgMTA0bDQ2IDI0LTQ2IDI0eiIgZmlsbD0iI2YwNTIzZiIvPjwvc3ZnPgo=",
+    "icon": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNTYgMjU2IiByb2xlPSJpbWciIGFyaWEtbGFiZWw9IkVkaXRyb29tIj48cmVjdCB3aWR0aD0iMjU2IiBoZWlnaHQ9IjI1NiIgcng9IjU4IiBmaWxsPSIjZmY3YTFhIi8+PGcgZmlsbD0iI2ZmZiI+PHJlY3QgeD0iMjYiIHk9IjE4IiB3aWR0aD0iMzAiIGhlaWdodD0iMjIiIHJ4PSI3Ii8+PHJlY3QgeD0iNzYiIHk9IjE4IiB3aWR0aD0iMzAiIGhlaWdodD0iMjIiIHJ4PSI3Ii8+PHJlY3QgeD0iMTI2IiB5PSIxOCIgd2lkdGg9IjMwIiBoZWlnaHQ9IjIyIiByeD0iNyIvPjxyZWN0IHg9IjE3NiIgeT0iMTgiIHdpZHRoPSIzMCIgaGVpZ2h0PSIyMiIgcng9IjciLz48cmVjdCB4PSIyNiIgeT0iMjE2IiB3aWR0aD0iMzAiIGhlaWdodD0iMjIiIHJ4PSI3Ii8+PHJlY3QgeD0iNzYiIHk9IjIxNiIgd2lkdGg9IjMwIiBoZWlnaHQ9IjIyIiByeD0iNyIvPjxyZWN0IHg9IjEyNiIgeT0iMjE2IiB3aWR0aD0iMzAiIGhlaWdodD0iMjIiIHJ4PSI3Ii8+PHJlY3QgeD0iMTc2IiB5PSIyMTYiIHdpZHRoPSIzMCIgaGVpZ2h0PSIyMiIgcng9IjciLz48L2c+PGcgZmlsbD0iIzIyMTUxMCI+PGVsbGlwc2UgY3g9IjExNiIgY3k9IjE0MCIgcng9IjUwIiByeT0iMzUiIHRyYW5zZm9ybT0icm90YXRlKC0xNiAxMTYgMTQwKSIvPjxjaXJjbGUgY3g9IjE1OCIgY3k9IjEwNiIgcj0iMjUiLz48cGF0aCBkPSJNMTc4IDk2bDM0IDEyLTM0IDEyeiIvPjxwYXRoIGQ9Ik03NiAxNTJMMjQgMTk2cS00IDMtMi0zbDE2LTQ0IDMwLTh6Ii8+PC9nPjxnIGZpbGw9IiNmZjdhMWEiPjxjaXJjbGUgY3g9IjE2NiIgY3k9IjEwMiIgcj0iNiIvPjxlbGxpcHNlIGN4PSIxMDgiIGN5PSIxMzIiIHJ4PSIyNCIgcnk9IjExIiB0cmFuc2Zvcm09InJvdGF0ZSgtMjIgMTA4IDEzMikiLz48cGF0aCBkPSJNNTIgMTY4bC0xNCAyMCA0LTI2eiIvPjwvZz48L3N2Zz4K",
     "summary": {
       "en": "Adds Editroom, the Mac video editor, to magpie's Library: its 44 MCP tools reach every agent magpie configures.",
       "zh": "把 macOS 视频剪辑软件 Editroom 加进 magpie 的 Library：它的 44 个 MCP 工具随 magpie 分发给所有 agent。"
