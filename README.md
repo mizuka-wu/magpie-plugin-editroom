@@ -51,11 +51,13 @@ tools appear as `editroom__<tool>`.
 
 ## After it adds one
 
-Restart magpie once. Its hub had already read the Library when it started, so it
-lists `editroom__*` in `find_tools` yet refuses the call ("no MCP server switched
-on for omp in magpie's Library gives it") until it comes back up — `magpie
-library sync` re-writes the agent configs but does not reload the hub. Check the
-entry with `magpie library mcp show editroom`.
+Nothing to restart. magpie reloads the Library as its file changes: here the
+entry landed at 17:54:29 and the hub's own record was rewritten at 17:54:31, and
+its tool list has carried the 44 `editroom__*` tools ever since. Check the entry
+with `magpie library mcp show editroom`, and the hub with a new session's
+`find_tools`. A Library window opened before the entry landed is the one thing
+that can still show a list without Editroom in it — close that tab and open it
+again; the entry is not what is missing.
 
 ## Options
 

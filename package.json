@@ -1,6 +1,6 @@
 {
   "name": "@mizuka-wu/magpie-plugin-editroom",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "description": "Editroom for magpie — the video editor's own MCP tools join magpie's Library, so every agent you connect can cut video without any agent-side MCP setup",
   "type": "module",
   "main": "./index.mjs",
