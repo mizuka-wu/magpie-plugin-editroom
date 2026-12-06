@@ -47,6 +47,14 @@ tools appear as `editroom__<tool>`.
   its tools, which is the app's own behaviour; the plugin only reads whether
   port 47920 is awake to say whether the editor is up right now.
 
+## After it adds one
+
+Restart magpie once. Its hub had already read the Library when it started, so it
+lists `editroom__*` in `find_tools` yet refuses the call ("no MCP server switched
+on for omp in magpie's Library gives it") until it comes back up — `magpie
+library sync` re-writes the agent configs but does not reload the hub. Check the
+entry with `magpie library mcp show editroom`.
+
 ## Options
 
 | | default | meaning |
